@@ -1,0 +1,55 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "chatapp-530ae",
+          "appId": "1:292120548372:android:b170563d4132f2d4b1c301",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "chatapp-530ae",
+          "appId": "1:292120548372:ios:4f926706254c42dab1c301",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "chatapp-530ae",
+          "appId": "1:292120548372:ios:4f926706254c42dab1c301",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "chatapp-530ae",
+          "configurations": {
+            "android": "1:292120548372:android:b170563d4132f2d4b1c301",
+            "ios": "1:292120548372:ios:4f926706254c42dab1c301",
+            "macos": "1:292120548372:ios:4f926706254c42dab1c301",
+            "web": "1:292120548372:web:eb00c53e01761794b1c301",
+            "windows": "1:292120548372:web:b17a918f03dfafb3b1c301"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
