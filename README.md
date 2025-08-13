@@ -1,16 +1,28 @@
-# message
+# ChatApplication
 
-A new Flutter project.
+Flutter ile geliştirilmiş modern sohbet uygulaması.
 
-## Getting Started
+## Özellikler
+- **Kullanıcı listesi** görüntüleme ve arama
+- **Gelişmiş kullanıcı arayüzü** ile mesajlaşma şablonu
+- **Kullanıcı engelleme** ve **mesaj raporlama** desteği
+- **Firebase Firestore** üzerinde `chat_room` ve diğer verilerin güvenli şekilde saklanması
+- **Tema Desteği** Dark ve Ligt tema ile kullanım.
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+## Ekran Görüntüleri
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Ana Sayfa
+![Ana Sayfa](github_repo/anasayfaa.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Başlangıç Ekranı
+![Başlangıç Ekranı](github_repo/baslangic.png)
+
+### Engelli Kullanıcı Görünümü
+![Engelli Kullanıcı Görünümü](github_repo/engelli.png)
+
+### Light Tema Görünümü
+![Light Tema Görünümü](github_repo/light_tema.png)
+
+### Mesajlaşma Arayüzü
+![Mesajlaşma Arayüzü](github_repo/mesajlasma.png)
